@@ -1,0 +1,9 @@
+﻿gap_id,data_gap,impact,priority,required_before_live_use
+DG01,Geocoded customer and depot locations / real road-network distances,Schematic distances cannot represent road geometry or routing restrictions.,Critical,Geocoded locations and a road-network distance/time matrix.
+DG02,Time-dependent traffic and historical travel-time distributions,Constant speed assumptions do not capture congestion peaks or uncertainty.,Critical,"GPS/telematics by route, day and time band."
+DG03,Vehicle weight and cubic capacity,Parcel-count capacity may overstate physical load feasibility.,High,Payload/cube limits plus parcel weights and dimensions.
+DG04,Actual service/parking/handover time,Fixed service times may understate stop duration.,High,"Stop-level arrival, service start and end timestamps."
+DG05,"Driver breaks, statutory rules, loading/unloading and depot operations",Current shift check is dispatch-to-return elapsed time only.,High,Applicable shift/break rules and depot process times.
+DG06,"Actual delivery penalty, failure, reattempt and customer-impact costs",INR 20/minute proxy is illustrative; savings are not realised.,High,"Measured cost-to-serve, failed delivery and reattempt data."
+DG07,Global vehicle-to-zone assignment and stop-transfer model,Current exact search is constrained to one vehicle per fixed zone.,High,Global multi-vehicle VRP with flexible assignments and constraints.
+DG08,Parcel-level demand volatility and intraday order cut-offs,Capacity scenarios cannot model within-day load spikes.,Medium,Order arrival profiles and parcel-level demand history.

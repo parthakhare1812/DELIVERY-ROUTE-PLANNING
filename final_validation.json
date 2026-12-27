@@ -1,0 +1,64 @@
+{
+  "project": "Delivery Route Planning & Last-Mile Optimisation",
+  "phase": "Phase 4 - Final Management Report & Portfolio Release",
+  "release_status": "COMPLETED_WITH_OPERATIONAL_SCOPE_LIMITATIONS",
+  "data_type": "Synthetic simulation data; not Amazon internal data",
+  "workbook": {
+    "file": "Delivery_Route_Planning_Final_Model.xlsx",
+    "worksheet_count": 24,
+    "phase3_worksheets_preserved": 20,
+    "phase4_worksheets_added": 4,
+    "reimported_and_inspected": true,
+    "formula_error_matches": 0
+  },
+  "report": {
+    "docx": "Final_Delivery_Route_Planning_Management_Report.docx",
+    "pdf": "Final_Delivery_Route_Planning_Management_Report.pdf",
+    "docx_render_pages": 6,
+    "pdf_pages": 6,
+    "visual_review": "Passed"
+  },
+  "key_results": {
+    "baseline_distance_km": 303.6,
+    "exact_distance_km": 202.45,
+    "distance_reduction_pct": 33.3169,
+    "baseline_late_stops": 12,
+    "exact_late_stops": 0,
+    "base_case_on_time_pct": 100.0,
+    "operating_cost_reduction_pct": 26.9481,
+    "total_modelled_cost_reduction_pct": 80.818,
+    "exact_search_candidates": 120960,
+    "scenario_combinations": 60,
+    "feasible_scenario_combinations": 44,
+    "feasible_grid_share_pct": 73.33
+  },
+  "scope_limitations": [
+    "Synthetic customer stops and schematic coordinates; not a road-network model.",
+    "Fixed vehicle-to-zone assignments in exact route search; no global multi-vehicle reassignment.",
+    "Constant-speed scenario assumptions; no live/time-dependent traffic.",
+    "Parcel-count capacity only; vehicle weight and cubic capacity not modelled.",
+    "Service time, driver rules and operating costs are illustrative.",
+    "INR 20 per late-minute impact proxy is not an actual fine or verified cost."
+  ],
+  "operational_readiness": {
+    "approved_for_live_dispatch": false,
+    "critical_gates_open": true,
+    "required_inputs": [
+      "Geocoded roads and travel-time matrix",
+      "Time-dependent GPS/telematics",
+      "Vehicle payload/cube and parcel dimensions",
+      "Observed stop service/parking times",
+      "Driver breaks and depot process rules",
+      "Actual cost-to-serve and failed-delivery costs",
+      "Global multi-vehicle VRP"
+    ]
+  },
+  "archive": {
+    "expected_members": 25,
+    "source_phase_packages_preserved": true,
+    "source_archives_zip_test": "Passed",
+    "final_zip_integrity": "Passed",
+    "sha256_checks": "Passed for all manifest entries",
+    "final_zip_member_count": 25
+  }
+}

@@ -1,0 +1,78 @@
+🚀 **Project Completed | Delivery Route Planning & Last-Mile Optimisation — End-to-End Supply Chain Analytics Project**
+
+I'm excited to share the completion of my **Delivery Route Planning & Last-Mile Optimisation Project**, an independent e-commerce logistics simulation inspired by delivery operations at Amazon.
+
+The objective was to understand how businesses can plan efficient delivery routes, meet customer delivery windows, utilise fleet capacity effectively and minimise transportation costs.
+
+I developed this project through four structured analytical phases.
+
+📌 **Key Areas Covered:**
+
+🔹 **1. Delivery Network & Baseline Analysis**
+- Designed a simulated delivery network with 24 customer stops, 48 parcels and 3 delivery vehicles.
+- Created customer delivery time windows and a distance matrix.
+- Developed an initial dispatch schedule.
+- Evaluated route distance, delivery delays, vehicle utilisation and operating costs.
+
+🔹 **2. Time-Window-Aware Route Optimisation**
+- Compared baseline dispatch, time-window-first nearest neighbour and exact route sequencing.
+- Evaluated 120,960 possible route sequences across three delivery zones.
+- Optimised delivery sequences while considering customer time windows and vehicle shift limits.
+- Compared route distance, on-time performance and operating costs.
+
+**Key result:** Reduced total route distance from 303.60 km to 202.45 km, a reduction of approximately **33.32%**.
+
+On-time delivery performance improved from 50% to 100% in the simulated base case, eliminating all 12 baseline late stops.
+
+🔹 **3. Fleet, Cost & Scenario Analysis**
+- Evaluated different traffic speeds and road-detour scenarios.
+- Conducted 60 operating scenario combinations.
+- Analysed fleet capacity and vehicle utilisation.
+- Examined route feasibility under traffic disruptions.
+- Compared operating costs and delivery-service performance.
+
+The scenario analysis helped identify the traffic conditions under which the existing route plan starts experiencing delivery delays and overtime.
+
+🔹 **4. Final Management Review & Portfolio Release**
+- Consolidated baseline and optimised route performance.
+- Developed management recommendations for dispatch and fleet utilisation.
+- Prepared an implementation action plan.
+- Created an executive dashboard and final management report.
+- Documented model assumptions, data limitations and validation results.
+
+📊 **Project Deliverables**
+- A cumulative Excel workbook containing 24 worksheets.
+- Synthetic delivery-stop dataset and distance matrix.
+- Baseline and optimised route schedules.
+- Route sequencing and optimisation analysis.
+- Traffic and fleet-capacity sensitivity analysis.
+- Operating-cost comparison.
+- Executive dashboard and management action plan.
+- Final management report in PDF and editable Word formats.
+- Complete project documentation and audit trail.
+
+💡 **My Biggest Learning**
+
+This project helped me understand that delivery route planning is not simply about finding the shortest path.
+
+It requires balancing multiple operational priorities:
+
+- Minimising transportation distance.
+- Meeting customer delivery time windows.
+- Managing vehicle capacity.
+- Handling traffic disruptions.
+- Controlling operating costs.
+- Maintaining reliable delivery performance.
+
+One important takeaway was that the shortest route is not necessarily the best route. Customer commitments and operational constraints must be considered alongside distance and cost.
+
+**Tools & Concepts:**  
+Microsoft Excel | Route Optimisation | Vehicle Routing Problem (VRP) | Time-Window Constraints | Last-Mile Delivery | Fleet Management | Scenario Analysis | Cost Optimisation | Logistics Analytics | KPI Dashboards
+
+This is an independent educational portfolio simulation. All delivery locations, coordinates, distances, traffic conditions, fleet inputs and operating costs are synthetic. The project does not use Amazon's internal data or represent a live navigation solution.
+
+Completing this project has strengthened my analytical thinking, optimisation skills and understanding of data-driven logistics and supply-chain decisions.
+
+Looking forward to applying these learnings to more challenging operations research and supply-chain analytics problems!
+
+#SupplyChainManagement #RouteOptimization #Logistics #LastMileDelivery #SupplyChainAnalytics #OperationsResearch #FleetManagement #Excel #DataAnalytics #TransportationManagement #Amazon #LearningByDoing

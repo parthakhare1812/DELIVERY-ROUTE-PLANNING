@@ -1,0 +1,4 @@
+﻿strategy,distance_km,late_stops,on_time_pct,vehicle_hours,operating_cost_inr,late_impact_proxy_inr,total_modelled_cost_inr,distance_saving_vs_baseline_pct,operating_cost_saving_vs_baseline_pct,total_modelled_cost_saving_vs_baseline_pct
+Baseline ID order,303.6,12,50.0,25.3133,10452.4,29354.0,39806.4,0,0,0
+Time-window nearest neighbour,202.9,0,100.0,17.0132,7643.78,0,7643.78,33.1686,26.8706,80.7976
+Exact sequence optimisation,202.45,0,100.0,17.0132,7635.68,0,7635.68,33.3169,26.9481,80.818

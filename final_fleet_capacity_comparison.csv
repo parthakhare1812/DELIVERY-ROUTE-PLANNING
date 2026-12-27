@@ -1,0 +1,7 @@
+﻿fleet_scenario,vehicles,capacity_per_vehicle_parcels,total_parcels,total_capacity,capacity_utilisation_pct,headroom_parcels,fixed_vehicle_cost_per_day_inr,fixed_zone_fit,decision_note
+Tight capacity fleet,3,16,48,48,100.0,0,1950,Yes,Fits current parcel count exactly; no parcel buffer.
+Current fleet baseline,3,18,48,54,88.89,6,1950,Yes,Current fixed-zone plan; 2-parcel headroom per vehicle.
+Higher capacity vehicles,3,20,48,60,80.0,12,1950,Yes,More nominal buffer; payload and cubic capacity still need validation.
+One reserve vehicle,4,18,48,72,66.67,24,2600,Yes,Adds INR 650/day; benefit not quantified without re-routing.
+Two-vehicle pooled fleet,2,24,48,48,100.0,0,1300,No,Aggregate capacity covers parcels but cannot retain one vehicle per each of 3 fixed zones.
+Six smaller vehicles,6,12,48,72,66.67,24,3900,Yes,"Requires route splitting and re-optimisation; adds INR 1,950/day."
